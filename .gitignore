@@ -1,0 +1,23 @@
+# Environment Variables
+.env
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Testing / logs
+*.log
+debug_output.txt
+models.txt
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# IDE files
+.vscode/
+.idea/
